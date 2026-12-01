@@ -895,7 +895,7 @@ MODE_HEADER_FIELDS = [MODE_HEADER_ID, LINE_TYPE_LU_ID, DATA_FILE_ID,
 
 MODE_CTS_FIELDS = [MODE_HEADER_ID, 'field', TOTAL_LC, FY_OY, FY_ON, FN_OY, FN_ON,
                    BASER, FMEAN, 'acc', 'fbias', 'pody', 'podn', 'pofd',
-                   'far', 'csi', 'gss', 'hk', 'hss', 'odds']
+                   'far', 'csi', 'gss', 'hk', 'hss', 'odds', 'lodds', 'orss', 'eds', 'seds', 'edi', 'sedi', 'bagss']
 
 MODE_SINGLE_FIELDS = [MODE_OBJ_ID, MODE_HEADER_ID, OBJECT_ID, OBJECT_CAT,
                       CENTROID_X, CENTROID_Y, CENTROID_LAT, CENTROID_LON,
